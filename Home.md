@@ -38,3 +38,6 @@ Via de dev-tools van je browser kan je kijken wat er bij jou in de localStorage 
 ![image](https://user-images.githubusercontent.com/58043913/110789129-d2875f80-826f-11eb-9e70-ffea249b735b.png)  
 Bij coolblue zie je een key genaamd _wishList_ met daarin een value. Deze value heeft alle product id's die je in je wishlist hebt gestopt.
 Coolblue slaat ook je vorige zoekwoorden op, bij _previousSearchValues_.
+
+**Wat gebeurt er met de website(wishList) als ik LocalStorage uitzet?**  
+Zodra ik mijn localStorage clear en refresh, herschrijft de website de informatie weer terug. De laptop blijft ook gewoon in mijn wishlist, dit betekent dat ze dus waarschijnlijk een back-up plan voor hebben.
