@@ -81,6 +81,7 @@ Voor meer toetsen kijk op: [microsoft keyboard access](https://support.microsoft
 * De flow van de tabs is niet duidelijk. Of dat je helemaal naar onder moet tabben voor een belangrijke actie
 * Tabs/elementen die niet zichtbaar zijn
 
+**Wat zeggen andere mensen?**  
 Chris Ashton heeft een dag het web gebruikt met alleen zijn keyboard. ([Hier](https://www.smashingmagazine.com/2018/07/web-with-just-a-keyboard/) beschrijft hij zijn avontuur [I Used The Web For A Day With Just A Keyboard](https://www.smashingmagazine.com/2018/07/web-with-just-a-keyboard/))
 
 Hij zegt dat er 3 verschillende mensen zijn die zijn/haar toetsenbord gebruikt om te navigeren door het web:
@@ -94,7 +95,7 @@ Chris bezoekt eerst youtube.com, die haalt al veel hoofdpijn weg d.m.v. een auto
 Hij bezoekt nog veel meer websites en verteld waar het wel goed werkt en waar het beter kan.
 
 **Hoe testen wij dit?**  
-Gooi die muis maar uit het raam, zet je trackpad uit! En surf you go. 🏄
+Gooi die muis maar uit het raam, zet je trackpad uit en surf you go! 🏄
 
 
 Als ik op [thuisbezorgd.nl](https://www.thuisbezorgd.nl/) navigeer zie ik de focus-state heel slecht. Dus je ziet gewoon niet waar je op dat moment op focust, het werkt voor geen meter.  
