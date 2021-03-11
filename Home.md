@@ -39,5 +39,26 @@ Via de dev-tools van je browser kan je kijken wat er bij jou in de localStorage 
 Bij coolblue zie je een key genaamd _wishList_ met daarin een value. Deze value heeft alle product id's die je in je wishlist hebt gestopt.
 Coolblue slaat ook je vorige zoekwoorden op, bij _previousSearchValues_.
 
+**Zijn er nadelen aan LocalStorage?**  
+Ja, zeker wel, R.Degges legt uit in [Please Stop Using Local Storage](https://dev.to/rdegges/please-stop-using-local-storage-1i04) dat er een paar nadelen zijn:
+* Je kan alleen strings opslaan in localStorage, waardoor gecompliceerdere data er niet echt in kan. Je zou `JSON.stringify()` kunnen gebruiken, "_but that's an ugly hack_".
+* localStorage werkt synchroon, waardoor het laden van meerdere localStorage key's langzaam gaat en je applicatie kan vertragen.
+* Web workers kunnen niet werken met localStorage, waardoor achtergrond processen(voor bijv performance) en chrome extensies niet samen kunnen werken met localStorage.
+* Je kan max +/- 5MB opslaan in localStorage. Het is al redelijk vel, maar als je echt een applicatie hebt die intensief is met data of offline-werkend moet zijn, moet je wel een alternatief zoeken.
+* Iedereen en elk JavaScript code kan bij de localStorage. Dus de beveiliging is heel laag.
+
+In principe vallen de nadelen wel mee. Behalve bij het laatste punt, de beveiliging.
+LocalStorage is op bijna geen een manier beveiligd, waardoor je **nooit** gevoelige informatie moet opslaan in localStorage, ook geen tijdelijke informatie.
+
 **Wat gebeurt er met de website(wishList) als ik LocalStorage uitzet?**  
+[Thuisbezorgd.nl](https://www.thuisbezorgd.nl/) slaat je address op in localStorage, zodat je niet meer je address hoeft in te vullen.
+Maar ze slaan ook je winkelwagen op voor de laatste winkel je hebt bezocht, waardoor je terug kan browsen nadat je iets hebt toegevoegd, maar als je dan later weer terug komt naar dat restaurant, staan nog wel de goede producten in je winkelwagen.
+Als ik de localStorage clear en refresh staan de producten niet meer in de winkelwagen. Het address onthoudt tie wel.
+
+Ik heb een eigen website waar ik localStorage gebruik voor de winkelwagen.
+
 Zodra ik mijn localStorage clear en refresh, herschrijft de website de informatie weer terug. De laptop blijft ook gewoon in mijn wishlist, dit betekent dat ze dus waarschijnlijk een back-up plan voor hebben.
+Als ik in chrome m'n cookies en localstorage uitschakel, dan is mijn wishlist wel echt leeg. Helaas kan chrome alleen cookies **en** localstorage uitschakelen, niet alleen localstorage.
+
+## Bronnen
+* [Please, stop using local storage - R.Degges](https://dev.to/rdegges/please-stop-using-local-storage-1i04)
