@@ -55,10 +55,12 @@ LocalStorage is op bijna geen een manier beveiligd, waardoor je **nooit** gevoel
 Maar ze slaan ook je winkelwagen op voor de laatste winkel je hebt bezocht, waardoor je terug kan browsen nadat je iets hebt toegevoegd, maar als je dan later weer terug komt naar dat restaurant, staan nog wel de goede producten in je winkelwagen.
 Als ik de localStorage clear en refresh staan de producten niet meer in de winkelwagen. Het address onthoudt tie wel.
 
-Ik heb een eigen website waar ik localStorage gebruik voor de winkelwagen.
+Ik heb een eigen website waar ik localStorage gebruik voor de winkelwagen. Als je dit uitzet werkt de winkelwagen niet meer, **dit kan ik oplossen d.m.v. terug te vallen op server-sessions**.
 
-Zodra ik mijn localStorage clear en refresh, herschrijft de website de informatie weer terug. De laptop blijft ook gewoon in mijn wishlist, dit betekent dat ze dus waarschijnlijk een back-up plan voor hebben.
+**Goede fix**  
+Zodra ik mijn localStorage clear en refresh op coolblue, herschrijft de website de informatie weer terug. De laptop blijft ook gewoon in mijn wishlist, dit betekent dat ze dus waarschijnlijk een back-up plan voor hebben.
 Als ik in chrome m'n cookies en localstorage uitschakel, dan is mijn wishlist wel echt leeg. Helaas kan chrome alleen cookies **en** localstorage uitschakelen, niet alleen localstorage.
 
 ## Bronnen
+* [Window.localStorage - MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
 * [Please, stop using local storage - R.Degges](https://dev.to/rdegges/please-stop-using-local-storage-1i04)
