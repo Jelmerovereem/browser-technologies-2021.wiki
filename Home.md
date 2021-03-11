@@ -50,7 +50,7 @@ Ja, zeker wel, R.Degges legt uit in [Please Stop Using Local Storage](https://de
 In principe vallen de nadelen wel mee. Behalve bij het laatste punt, de beveiliging.
 LocalStorage is op bijna geen een manier beveiligd, waardoor je **nooit** gevoelige informatie moet opslaan in localStorage, ook geen tijdelijke informatie.
 
-**Wat gebeurt er met de website(wishList) als ik LocalStorage uitzet?**  
+**Wat gebeurt er met de website als ik LocalStorage uitzet?**  
 [Thuisbezorgd.nl](https://www.thuisbezorgd.nl/) slaat je address op in localStorage, zodat je niet meer je address hoeft in te vullen.
 Maar ze slaan ook je winkelwagen op voor de laatste winkel je hebt bezocht, waardoor je terug kan browsen nadat je iets hebt toegevoegd, maar als je dan later weer terug komt naar dat restaurant, staan nog wel de goede producten in je winkelwagen.
 Als ik de localStorage clear en refresh staan de producten niet meer in de winkelwagen. Het address onthoudt tie wel.
