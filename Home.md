@@ -61,6 +61,44 @@ Ik heb een eigen website waar ik localStorage gebruik voor de winkelwagen. Als j
 Zodra ik mijn localStorage clear en refresh op coolblue, herschrijft de website de informatie weer terug. De laptop blijft ook gewoon in mijn wishlist, dit betekent dat ze dus waarschijnlijk een back-up plan voor hebben.
 Als ik in chrome m'n cookies en localstorage uitschakel, dan is mijn wishlist wel echt leeg. Helaas kan chrome alleen cookies **en** localstorage uitschakelen, niet alleen localstorage.
 
+### Muis/trackpad
+Wat als je muis of trackpad niet beschikbaar is op je laptop/pc?  
+Dan moet je het web gaan besturen d.m.v. je toetsenbord. Voor de echte nerds is dat natuurlijk daily practise, maar voor de "normale" mensen niet. Die hebben waarschijnlijk nog nooit de `tab` toets op hun toetsenbord gezien.⌨️
+
+Een website navigeren met je toetsenbord doe je voornamelijk met de volgende toetsen:
+* tab (navigeren door de algemene stukken)
+* pijltjes toetsen (dieper op een stuk ingaan en scrollen)
+* enter (iets openen of een link volgen / actie uitvoeren)
+* esc (iets sluiten)
+
+⚠️ ❗ **Dit verschilt per besturingssysteem!** ❗ ⚠️ 
+
+Voor meer toetsen kijk op: [microsoft keyboard access](https://support.microsoft.com/en-us/topic/keyboard-shortcuts-for-access-70a673e4-4f7b-4300-b8e5-3320fa6606e2)
+
+Chris Ashton heeft een dag het web gebruikt met alleen zijn keyboard. ([Hier](https://www.smashingmagazine.com/2018/07/web-with-just-a-keyboard/) beschrijft hij zijn avontuur [I Used The Web For A Day With Just A Keyboard](https://www.smashingmagazine.com/2018/07/web-with-just-a-keyboard/))
+
+Hij zegt dat er 3 verschillende mensen zijn die zijn/haar toetsenbord gebruikt om te navigeren door het web:
+* Mensen met een mobiliteit handicap die geen muis/trackpad kunnen gebruiken.
+* Mensen met een zicht handicap die klik-elementen niet kunnen zien op een pagina.
+* De awesome nerds die te cool zijn om een muis te gebruiken en keyboard-only door het leven surfen.
+
+![hackerman gif](https://i.giphy.com/media/QbumCX9HFFDQA/giphy.webp)
+
+Chris bezoekt eerst youtube.com, die haalt al veel hoofdpijn weg d.m.v. een autofocus te zetten op hun core-functie(katten filmpjes zoeken? 😼).
+
+**Hoe testen wij dit?**  
+Gooi die muis maar uit het raam, zet je trackpad uit! En surf you go. 🏄
+
+Als ik op [thuisbezorgd.nl](https://www.thuisbezorgd.nl/) navigeer zie ik de focus-state heel slecht. Dus je ziet gewoon niet waar je op dat moment op focust, het werkt voor geen meter.
+
+[Coolblue](https://www.coolblue.nl/) doet het al een stuk beter, maar nog lang niet goed genoeg. Ze gebruiken mega-menu's voor de navigatie, alleen ik kan de links naar de categorie pagina's niet openen... Wat een ramp. Er zijn hier en daar een paar invisible-tabs, maar voor de rest gaat het prima. Op de home-page is er gelukkig nog een ander navigatie blok die wel werkt. Zodra je op een andere pagina bent dan de home-pagina heb je een ander soort navigatie bar, die werkt gelukkig wel met tabs en enter.
+
+**Ultimate fix**  
+Veel accessibility onderzoekers geven aan dat je je site gewoon toegankelijk moet maken voor mensen die keyboard-only werken en dat je dat dus gewoon op die manier moet ontwikkelen.
+Om elementen tabbable te maken kan je `tabindex=""` gebruiken. Deze toegankelijkheid kan je nog verder uitbreiden met focus states. Je moet hier als ontwerpen en developer goed de scenario's uitdenken welke elementen belangrijk zijn en hoe de gebruiker de flow doorgaat.
+
+
 ## Bronnen
 * [Window.localStorage - MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
 * [Please, stop using local storage - R.Degges](https://dev.to/rdegges/please-stop-using-local-storage-1i04)
+* [I Used The Web For A Day With Just A Keyboard](https://www.smashingmagazine.com/2018/07/web-with-just-a-keyboard/)
