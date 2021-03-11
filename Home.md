@@ -21,3 +21,20 @@ Welcome to the browser-technologies-2021 wiki!
    1. ..
 1. localStorage
    1. Wat als browser het niet ondersteund?
+
+
+### localStorage
+Met localStorage kan een website informatie opslaan zonder een vervaltijd. Dit wordt vaak gebruikt voor bijvoorbeeld winkelwagens en zoekopdrachten.
+Deze data/informatie wordt opgeslagen in de localStorage. Dit staat in je browser.
+Via de dev-tools van je browser kan je kijken wat er bij jou in de localStorage is opgeslagen per site.
+
+1. Ga naar je gewenste website: [Ik kies coolblue](https://www.coolblue.nl/)
+2. Voeg iets toe aan je winkelwagen, wishlist o.i.d.:  
+![coolblue screenshot](https://user-images.githubusercontent.com/58043913/110788890-82100200-826f-11eb-932b-35236cf3a644.png)
+3. Open je dev-tools: (In chrome d.m.v. `ctrl + shift + i`)
+4. Navigaar naar het kopje _application_:
+![image](https://user-images.githubusercontent.com/58043913/110789008-ae2b8300-826f-11eb-8222-65c7bcb8d2be.png)  
+5. En dan onder Storage naar LocalStorage:  
+![image](https://user-images.githubusercontent.com/58043913/110789129-d2875f80-826f-11eb-9e70-ffea249b735b.png)  
+Bij coolblue zie je een key genaamd _wishList_ met daarin een value. Deze value heeft alle product id's die je in je wishlist hebt gestopt.
+Coolblue slaat ook je vorige zoekwoorden op, bij _previousSearchValues_.
