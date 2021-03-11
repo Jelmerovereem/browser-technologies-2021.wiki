@@ -89,6 +89,7 @@ Hij zegt dat er 3 verschillende mensen zijn die zijn/haar toetsenbord gebruikt o
 * Mensen met een zicht handicap die klik-elementen niet kunnen zien op een pagina.
 * De awesome nerds die te cool zijn om een muis te gebruiken en keyboard-only door het leven surfen.
 
+![Nerd gif](https://i.giphy.com/media/llKJGxQ1ESmac/giphy.webp)
 ![hackerman gif](https://i.giphy.com/media/QbumCX9HFFDQA/giphy.webp)
 
 Chris bezoekt eerst youtube.com, die haalt al veel hoofdpijn weg d.m.v. een autofocus te zetten op hun core-functie(katten filmpjes zoeken? 😼).
