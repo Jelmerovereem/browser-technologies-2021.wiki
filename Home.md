@@ -58,7 +58,7 @@ Als ik de localStorage clear en refresh staan de producten niet meer in de winke
 Ik heb een eigen website waar ik localStorage gebruik voor de winkelwagen. Als je dit uitzet werkt de winkelwagen niet meer, **dit kan ik oplossen d.m.v. terug te vallen op server-sessions**.
 
 **Goede fix**  
-Zodra ik mijn localStorage clear en refresh op coolblue, herschrijft de website de informatie weer terug. De laptop blijft ook gewoon in mijn wishlist, dit betekent dat ze dus waarschijnlijk een back-up plan voor hebben.
+Zodra ik mijn localStorage clear en refresh op Coolblue, herschrijft de website de informatie weer terug. Het product(de laptop 💻) blijft ook gewoon in mijn wishlist, dit betekent dat ze dus waarschijnlijk een back-up plan voor hebben.
 Als ik in chrome m'n cookies en localstorage uitschakel, dan is mijn wishlist wel echt leeg. Helaas kan chrome alleen cookies **en** localstorage uitschakelen, niet alleen localstorage.
 
 ### Muis/trackpad
@@ -75,6 +75,12 @@ Een website navigeren met je toetsenbord doe je voornamelijk met de volgende toe
 
 Voor meer toetsen kijk op: [microsoft keyboard access](https://support.microsoft.com/en-us/topic/keyboard-shortcuts-for-access-70a673e4-4f7b-4300-b8e5-3320fa6606e2)
 
+**Mogelijk voorkomende problemen**  
+* Links die niet openen met enter, dus geen navigatie mogelijk
+* Belangrijke elementen/acties verstopt onder dropdowns/tabs die niet accessable zijn
+* De flow van de tabs is niet duidelijk. Of dat je helemaal naar onder moet tabben voor een belangrijke actie
+* Tabs/elementen die niet zichtbaar zijn
+
 Chris Ashton heeft een dag het web gebruikt met alleen zijn keyboard. ([Hier](https://www.smashingmagazine.com/2018/07/web-with-just-a-keyboard/) beschrijft hij zijn avontuur [I Used The Web For A Day With Just A Keyboard](https://www.smashingmagazine.com/2018/07/web-with-just-a-keyboard/))
 
 Hij zegt dat er 3 verschillende mensen zijn die zijn/haar toetsenbord gebruikt om te navigeren door het web:
@@ -85,13 +91,17 @@ Hij zegt dat er 3 verschillende mensen zijn die zijn/haar toetsenbord gebruikt o
 ![hackerman gif](https://i.giphy.com/media/QbumCX9HFFDQA/giphy.webp)
 
 Chris bezoekt eerst youtube.com, die haalt al veel hoofdpijn weg d.m.v. een autofocus te zetten op hun core-functie(katten filmpjes zoeken? 😼).
+Hij bezoekt nog veel meer websites en verteld waar het wel goed werkt en waar het beter kan.
 
 **Hoe testen wij dit?**  
 Gooi die muis maar uit het raam, zet je trackpad uit! En surf you go. 🏄
 
-Als ik op [thuisbezorgd.nl](https://www.thuisbezorgd.nl/) navigeer zie ik de focus-state heel slecht. Dus je ziet gewoon niet waar je op dat moment op focust, het werkt voor geen meter.
 
-[Coolblue](https://www.coolblue.nl/) doet het al een stuk beter, maar nog lang niet goed genoeg. Ze gebruiken mega-menu's voor de navigatie, alleen ik kan de links naar de categorie pagina's niet openen... Wat een ramp. Er zijn hier en daar een paar invisible-tabs, maar voor de rest gaat het prima. Op de home-page is er gelukkig nog een ander navigatie blok die wel werkt. Zodra je op een andere pagina bent dan de home-pagina heb je een ander soort navigatie bar, die werkt gelukkig wel met tabs en enter.
+Als ik op [thuisbezorgd.nl](https://www.thuisbezorgd.nl/) navigeer zie ik de focus-state heel slecht. Dus je ziet gewoon niet waar je op dat moment op focust, het werkt voor geen meter.  
+![Thuisbezorgd tabben](https://user-images.githubusercontent.com/58043913/110806586-80036e80-8282-11eb-83a0-606bcdb405a4.gif)
+
+[Coolblue](https://www.coolblue.nl/) doet het al een stuk beter, maar nog lang niet goed genoeg. Ze gebruiken mega-menu's voor de navigatie, alleen ik kan de links naar de categorie pagina's niet openen... Wat een ramp. Je moet ook helemaal door de zoekbalk heen tabben om verder te komen. Er zijn hier en daar een paar invisible-tabs, maar voor de rest gaat het prima. Op de home-page is er gelukkig nog een ander navigatie blok die wel werkt. Zodra je op een andere pagina bent dan de home-pagina heb je een ander soort navigatie bar, die werkt gelukkig wel met tabs en enter.  
+![Coolblue tabben](https://user-images.githubusercontent.com/58043913/110807574-77f7fe80-8283-11eb-98cb-776469f91742.gif)
 
 **Ultimate fix**  
 Veel accessibility onderzoekers geven aan dat je je site gewoon toegankelijk moet maken voor mensen die keyboard-only werken en dat je dat dus gewoon op die manier moet ontwikkelen.
