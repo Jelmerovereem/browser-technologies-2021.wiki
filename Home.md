@@ -108,6 +108,7 @@ Als ik op [thuisbezorgd.nl](https://www.thuisbezorgd.nl/) navigeer zie ik de foc
 **Ultimate fix**  
 Veel accessibility onderzoekers geven aan dat je je site gewoon toegankelijk moet maken voor mensen die keyboard-only werken en dat je dat dus gewoon op die manier moet ontwikkelen.
 Om elementen tabbable te maken kan je `tabindex=""` gebruiken. Deze toegankelijkheid kan je nog verder uitbreiden met focus states. Je moet hier als ontwerpen en developer goed de scenario's uitdenken welke elementen belangrijk zijn en hoe de gebruiker de flow doorgaat.
+Je kan ook custom keyboard shortcuts toevoegen met `aria-keyshortcuts=""`.
 
 
 ## Bronnen
