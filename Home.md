@@ -5,6 +5,10 @@ Welcome to the browser-technologies-2021 wiki!
 1. Afbeeldingen  
    1. Verbinding is slecht dus gebruiker ziet afbeeldingen niet  
    Fix dit met `alt=""`
+
+Image placeholders zijn een manier om missende afbeeldingen te fixen.
+`alt=""` hoeft niet altijd. Alleen als het echt nodig is.
+
 1. Custom fonts
    1. Custom fonts kunnen geblokkeerd worden.
    1. Fonts kunnen lang duren om ingeladen te worden.
